@@ -1,0 +1,15 @@
+Der Anfang :/
+Bis jetzt noch wenig usecases
+Die offizielle Dokumentation von git ist nicht besonders Übersicht, weshalb eine genauere Erklärung mit Beispielen hilfreich wären 
+branched managen/zurücksetzen/auseinanderhalten
+Merge Conflikte ohne zu wissen, wie man diese am besten lösen kann
+git aliasing für mehrere Befehle mit positionellen Parametern
+Die Vielseitigkeit und damit verbundene Komplexität von git
+Nein
+lange Fehlermeldungen 
+Git setup
+commits messages nachträglich ändern, commits in der Verganheti löschen (interactive rebase), detached HEAD state
+Ich habe keine klare Übersicht für mögliche git Befehle
+bestimmten befehl ein mal benutz, danach vergessen
+no
+Keine Übersicht für Git commands

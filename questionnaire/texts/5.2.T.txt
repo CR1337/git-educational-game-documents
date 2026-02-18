@@ -1,0 +1,13 @@
+Keine; fühle mich wohl mit dem was ich mache, aber habe keinen breiten Horizont :)
+Branching/ Merging
+rebasen
+Merge
+keine, die ich bisher verwenden musste
+merge
+merge conflicts
+Merge konflikte
+Branches mit Konflikten
+branches mergen/ erstellen
+im not sure, i don’t know many commands 
+Merging and Branching
+Ich musste noch nie mit Merge Konflikten arbeiten und habe keine Ahnung wie das funktioniert 

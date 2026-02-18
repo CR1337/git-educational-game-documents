@@ -1,0 +1,20 @@
+Merge inkl. Konflikte
+basics
+Basics: add, Commit, push pull und branch merge 
+Zusammenarbeit 
+Das man nur einen SSH Server benötigt um zusammen zu arbeiten und wie man effizient zusammen arbeitet kann. (pseudo Multiplayer?)
+branch head managen
+Erstellen eines keys und den key reseten
+Zusammenarbeit via PRs samt branch protection rules
+Probleme, die man beim kooperativen Arbeiten mit gemeinsamen git Repo hat und wie man sie behebt, also z.B. bisect, reset, rebase, ...
+Nicht nur GUI-Modus, sondern auch CLI-Befehle
+Branching, Mergekonflikte
+alle
+Hilfreiche Dinge die man sonst nicht so sieht 
+commits, branches, merges
+Merging and Branching
+Grundkonzepte
+branchen 
+Zusammenarbeit mit anderen
+most used commands
+Merging and Branching
