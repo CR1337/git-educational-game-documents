@@ -236,3 +236,11 @@ Die Folgenden Fragen verwenden eine Likert-Skala von 1 (trifft gar nicht zu) bis
 ### Won't haves
 
 - Multiplayer
+
+TODO: 
+- 3 große Punkte aus Exposevortrag
+- Gamification Taxonomy
+
+- Abgrezung von andeeren: unser Puzzle
+    - andere hatten code oder abstraktes
+
